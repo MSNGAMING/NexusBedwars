@@ -1,5 +1,7 @@
 package dev.nexus.bedwars.platform;
 
+import io.papermc.paper.registry.RegistryAccess;
+import io.papermc.paper.registry.RegistryKey;
 import org.bukkit.NamespacedKey;
 import org.bukkit.Particle;
 import org.bukkit.Registry;
@@ -27,7 +29,7 @@ public final class Compat {
     private Compat() {}
 
     public static Enchantment enchantment(String key) {
-        return Registry.ENCHANTMENT.get(NamespacedKey.minecraft(key));
+        return RegistryAccess.registryAccess().getRegistry(RegistryKey.ENCHANTMENT).get(NamespacedKey.minecraft(key));
     }
 
     public static PotionEffectType effect(String key) {

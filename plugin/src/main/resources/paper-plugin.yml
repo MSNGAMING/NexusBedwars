@@ -1,7 +1,7 @@
 name: NexusBedwars
 version: '${version}'
 description: Enterprise-grade Bedwars for Paper, Purpur and Folia
-authors: [NexusDev]
+authors: [NexusDevs]
 website: https://example.com/nexusbedwars
 
 main: dev.nexus.bedwars.BedwarsPlugin

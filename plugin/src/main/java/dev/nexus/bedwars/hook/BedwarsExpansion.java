@@ -41,7 +41,7 @@ public final class BedwarsExpansion extends PlaceholderExpansion {
     }
 
     @Override public String getIdentifier() { return "bedwars"; }
-    @Override public String getAuthor() { return "NexusDev"; }
+    @Override public String getAuthor() { return "NexusDevs"; }
     @Override public String getVersion() { return plugin.getPluginMeta().getVersion(); }
     @Override public boolean persist() { return true; }
 
